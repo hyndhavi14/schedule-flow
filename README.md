@@ -2,7 +2,7 @@
 
 A calm, responsive daily planner inspired by the Schedule Flow project report. Organize tasks by date, category, priority, and completion state.
 
-The accompanying [8-slide project presentation](./Schedule-Flow-Project-Presentation.pptx) summarizes the project report.
+The accompanying [8-slide project presentation](./Schedule-Flow-Project-Presentation.pptx) summarizes the project report. A [PDF version](./Schedule-Flow-Project-Presentation.pdf) is also available.
 
 ## Run locally
 
